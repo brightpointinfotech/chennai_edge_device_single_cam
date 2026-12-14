@@ -1,0 +1,8 @@
+redis
+boto3
+requests
+flask
+numpy
+psutil
+gputil
+

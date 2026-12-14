@@ -1,0 +1,23 @@
+# Model weights and engine/encrypted artifacts
+*.pt
+*.pth
+*.weights
+*.engine
+*.enc
+*.onnx
+*.plan
+*.safetensors
+*.ckpt
+
+# Local models, datasets, generated output, and runtime data
+/models/
+/encrypted_models/
+/new_dataset/
+/output_images/
+/buffer/
+/logs/
+
+# Local secrets
+.env
+.env.*
+!.env.example
