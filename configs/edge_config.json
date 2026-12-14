@@ -1,0 +1,55 @@
+{
+  "edge_device_id": "238985982748164096",
+  "site_id": "220892523143389184",
+  "line_id": "228504981127327744",
+  
+
+  "camera": {
+    "mode": "camera",
+    "image_path": "/workspace/yolo/gdd/shoe_security/test.jpeg",
+    "rtsp_url": null,
+    "v4l2_device": "/dev/video0",
+    "width": 1600,
+    "height": 1200,
+    "fps": 50
+  },
+
+  "capture": {
+    "delay_seconds": 3
+  },
+
+  "redis": {
+    "host": "192.168.0.109",
+    "port": 6379,
+    "queue": "gdd:capture_queue",
+    "result_channel": "gdd:results"
+  },
+
+  "central_server": {
+    "health_api": "http://192.168.0.109:6006/api/v1/edge/health",
+    "alert_api": "http://192.168.0.109:6006/api/v1/edge/alert",
+    "api_key": "EDGE_SECRET"
+  },
+
+  "model": {
+    "imgsz": 960,
+    "conf": 0.08
+  },
+
+  "minio": {
+    "endpoint": "http://192.168.0.109:9000",
+    "bucket": "gdd-inspections",
+    "access_key": "minioadmin",
+    "secret_key": "minioadmin"
+  },
+
+  "buffer": {
+    
+    "base_dir": "/workspace/yolo/gdd/buffer"
+  },
+
+  "alerts": {
+    "timeout": 5,
+    "retry": 3
+  }
+}
